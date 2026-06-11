@@ -1,0 +1,18 @@
+## Dotnet
+bin/
+obj/
+*.user
+*.db
+*.db-shm
+*.db-wal
+
+## Rider/VS
+.vs/
+.idea/
+*.suo
+
+## Publish
+publish/
+
+## Secrets
+appsettings.Development.json
